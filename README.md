@@ -73,7 +73,7 @@
 
 ### NAVER | FE플랫폼 인턴 (2020.01 - 2020.02)
 
-- face-api.js와 Canvas로 얼굴 특징점을 인식해 입술과 볼에 화장을 입히는 시뮬레이터 개발
+- 얼굴 랜드마크 인식 기술과 Canvas를 활용한 가상 메이크업 시뮬레이터 개발
 - 약어 자동 확장 모듈, 지도 기반 길찾기 UI 개발
 
 `JavaScript` `TensorFlow.js` `Canvas API`
@@ -90,16 +90,6 @@
 `React` `Redux Toolkit` `StyleX` `Webpack`
 
 > GitHub Pages에서는 정적 웹 도구만 제공하며, 기존 서버 API 의존 기능은 제외됩니다.
-
-### [W4 Makeup](https://github.com/deokisys/w4makeupFE) | [데모](https://deokisys.github.io/w4makeupFE/)
-
-얼굴 특징점 인식 결과에 따라 가상 메이크업을 적용하는 웹 시뮬레이터
-
-- BlazeFace와 face-api.js의 얼굴 랜드마크 인식 결과를 비교하고, 특징점을 활용한 Canvas 기반 볼·입술 메이크업 구현
-- 기존 Vanilla JavaScript 환경을 React로 전환하고, 색상 선택 UI를 개선
-- GitHub Actions와 GitHub Pages로 빌드 및 배포 자동화
-
-`React` `face-api.js` `TensorFlow.js` `Canvas API` `Webpack`
 
 ## 📕 Certificates (취득 이력)
 
